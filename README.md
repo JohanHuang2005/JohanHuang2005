@@ -5,12 +5,13 @@
 </p>
 
 <p align="center">
-  B.Sc. @ BUPT · Perception · Understanding · Forecasting
+  B.Eng. student in Electronic Information Engineering @ BUPT (rank ≈1%) · Perception · Understanding · Forecasting
 </p>
 
 ---
 
-- 🔭 I’m currently working on **time-series world models for forecasting** at Siemens DAI R AIX-CN
+- 🔭 I worked on **time-series world models for forecasting** at Siemens DAI R AIX-CN (Jul–Nov 2026)
+- 🎓 Incoming Master of Electronic Information student at **Peking University** (Sep 2027)
 - 🌱 I’m currently learning **data structures & algorithms** (rebuilding the foundations)
 - 🏆 **Xiaomi Scholarship** (2025–2026; ≈0.17%) · **National Scholarship** (2023–2024, 2024–2025)
 - 👯 I’m looking to collaborate on **quality open-source** — open to serious collaboration of any kind
@@ -33,6 +34,13 @@
 </p>
 
 ---
+
+### Research
+
+- [TriCal](https://doi.org/10.1109/TMC.2026.3757428) — IEEE Transactions on Mobile Computing, accepted
+- **mmGlimpse** — ACM/IEEE SenSys 2027, accepted
+- [Multi-task histological scoring](https://doi.org/10.1109/ICME66108.2026.11791938) — IEEE ICME 2026 Oral, co-first author ([arXiv](https://arxiv.org/abs/2605.29852))
+- **ST-VAA** — IEEE Transactions on Image Processing, under review
 
 ### GitHub stats
 
