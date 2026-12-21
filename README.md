@@ -37,10 +37,11 @@
 
 ### Research
 
-- [TriCal](https://doi.org/10.1109/TMC.2026.3757428) — IEEE Transactions on Mobile Computing, accepted
-- **mmGlimpse** — ACM/IEEE SenSys 2027, accepted
-- [Multi-task histological scoring](https://doi.org/10.1109/ICME66108.2026.11791938) — IEEE ICME 2026 Oral, co-first author ([arXiv](https://arxiv.org/abs/2605.29852))
-- **ST-VAA** — IEEE Transactions on Image Processing, under review
+- [TriCal](https://doi.org/10.1109/TMC.2026.3757428) · Apr 2025 – Oct 2025 — IEEE Transactions on Mobile Computing, accepted
+- **mmGlimpse** · May 2026 – Jul 2026 — ACM/IEEE SenSys 2027, accepted
+- [Multi-task histological scoring](https://doi.org/10.1109/ICME66108.2026.11791938) · Nov 2025 – Dec 2025 — IEEE ICME 2026 Oral, co-first author ([arXiv](https://arxiv.org/abs/2605.29852))
+- **ST-VAA** · Oct 2025 – Dec 2026 — IEEE Transactions on Image Processing, under review
+- **PolTrans** · Apr 2025 – Oct 2025 — Polarization-guided 3D reconstruction of transparent objects
 
 ### GitHub stats
 
